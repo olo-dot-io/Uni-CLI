@@ -20,6 +20,7 @@
   <a href="https://www.npmjs.com/package/@zenalexa/unicli"><img alt="npm version" src="https://img.shields.io/npm/v/@zenalexa/unicli?style=flat-square&color=0A6244"></a>
   <a href="./LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/license-Apache--2.0-073F2B?style=flat-square"></a>
   <img alt="Node 22.19 or newer" src="https://img.shields.io/badge/node-22.19%2B-D86A35?style=flat-square">
+  <a href="https://www.tensorblock.co/mcp/servers/github-olo-dot-io-uni-cli-2a96b5a3"><img src="https://mcp-index.tensorblock.co/v1/servers/github-olo-dot-io-uni-cli-2a96b5a3/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 <p align="center">
